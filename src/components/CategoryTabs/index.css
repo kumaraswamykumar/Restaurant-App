@@ -1,0 +1,25 @@
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px 0;
+  gap: 10px;
+}
+
+.tab-button {
+  background-color: #eaeaea;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.active-tab {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+@media screen and (min-width: 768px) {
+  .tab-button {
+    font-size: 16px;
+  }
+}
